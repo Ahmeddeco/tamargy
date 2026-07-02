@@ -17,6 +17,8 @@
 /.next/
 /out/
 
+/.mastra
+
 # production
 /build
 
@@ -41,3 +43,9 @@ yarn-error.log*
 next-env.d.ts
 
 /app/generated/prisma
+TODO.md
+/.idea
+/generated
+bot/public/*
+bot/public/*.duckdb
+bot/public/*.duckdb_wal

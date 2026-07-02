@@ -8,7 +8,7 @@ export const AccountSchema = z.object({
   id: z.string(),
   accountId: z.string(),
   providerId: z.string(),
-  userId: z.number(),
+  userId: z.string(),
   accessToken: z.string().nullish(),
   refreshToken: z.string().nullish(),
   idToken: z.string().nullish(),

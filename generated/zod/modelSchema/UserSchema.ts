@@ -5,9 +5,9 @@ import { z } from 'zod';
 /////////////////////////////////////////
 
 export const UserSchema = z.object({
-  id: z.number(),
+  id: z.string(),
+  name: z.string(),
   email: z.string(),
-  name: z.string().nullish(),
   emailVerified: z.boolean(),
   image: z.string().nullish(),
   createdAt: z.coerce.date(),

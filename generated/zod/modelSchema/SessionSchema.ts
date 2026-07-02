@@ -12,7 +12,7 @@ export const SessionSchema = z.object({
   updatedAt: z.coerce.date(),
   ipAddress: z.string().nullish(),
   userAgent: z.string().nullish(),
-  userId: z.number(),
+  userId: z.string(),
   impersonatedBy: z.string().nullish(),
 })
 
